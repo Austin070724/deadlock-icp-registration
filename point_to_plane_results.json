@@ -1,0 +1,234 @@
+[
+  {
+    "pair_idx": 0,
+    "src": "PS0WAD4X",
+    "tgt": "VEAVRKX3",
+    "tooth": 36,
+    "pt2pt_mm": 0.688,
+    "pt2pl_mm": 0.6865
+  },
+  {
+    "pair_idx": 1,
+    "src": "VEAVRKX3",
+    "tgt": "Q3NA514X",
+    "tooth": 36,
+    "pt2pt_mm": 4.2882,
+    "pt2pl_mm": 4.1621
+  },
+  {
+    "pair_idx": 2,
+    "src": "Q3NA514X",
+    "tgt": "QPYE7NOP",
+    "tooth": 36,
+    "pt2pt_mm": 2.3831,
+    "pt2pl_mm": 1.9705
+  },
+  {
+    "pair_idx": 3,
+    "src": "QPYE7NOP",
+    "tgt": "S0AON6PZ",
+    "tooth": 36,
+    "pt2pt_mm": 4.2727,
+    "pt2pl_mm": 4.2344
+  },
+  {
+    "pair_idx": 4,
+    "src": "YNKZHRP0",
+    "tgt": "RZ69JRI9",
+    "tooth": 36,
+    "pt2pt_mm": 0.9251,
+    "pt2pl_mm": 1.0277
+  },
+  {
+    "pair_idx": 5,
+    "src": "RZ69JRI9",
+    "tgt": "TUXRQYU8",
+    "tooth": 36,
+    "pt2pt_mm": 2.9607,
+    "pt2pl_mm": 2.9551
+  },
+  {
+    "pair_idx": 6,
+    "src": "TUXRQYU8",
+    "tgt": "SZQ66Y5A",
+    "tooth": 36,
+    "pt2pt_mm": 2.0856,
+    "pt2pl_mm": 2.0643
+  },
+  {
+    "pair_idx": 7,
+    "src": "XH94C2GV",
+    "tgt": "YQXY68KA",
+    "tooth": 36,
+    "pt2pt_mm": 1.6272,
+    "pt2pl_mm": 1.5877
+  },
+  {
+    "pair_idx": 8,
+    "src": "YQXY68KA",
+    "tgt": "WTZ3ZI3U",
+    "tooth": 36,
+    "pt2pt_mm": 5.7473,
+    "pt2pl_mm": 5.7584
+  },
+  {
+    "pair_idx": 9,
+    "src": "WTZ3ZI3U",
+    "tgt": "SJDH33M1",
+    "tooth": 36,
+    "pt2pt_mm": 2.7047,
+    "pt2pl_mm": 2.608
+  },
+  {
+    "pair_idx": 10,
+    "src": "SJDH33M1",
+    "tgt": "YN26T284",
+    "tooth": 36,
+    "pt2pt_mm": 1.2966,
+    "pt2pl_mm": 1.2475
+  },
+  {
+    "pair_idx": 11,
+    "src": "YN26T284",
+    "tgt": "S5VIQ478",
+    "tooth": 36,
+    "pt2pt_mm": 0.8511,
+    "pt2pl_mm": 0.8342
+  },
+  {
+    "pair_idx": 12,
+    "src": "S5VIQ478",
+    "tgt": "X9QY6TGT",
+    "tooth": 36,
+    "pt2pt_mm": 2.9369,
+    "pt2pl_mm": 2.8756
+  },
+  {
+    "pair_idx": 13,
+    "src": "X9QY6TGT",
+    "tgt": "PCXO5HOG",
+    "tooth": 36,
+    "pt2pt_mm": 4.0815,
+    "pt2pl_mm": 4.7107
+  },
+  {
+    "pair_idx": 14,
+    "src": "PCXO5HOG",
+    "tgt": "ORDHT9TX",
+    "tooth": 36,
+    "pt2pt_mm": 1.1045,
+    "pt2pl_mm": 1.3557
+  },
+  {
+    "pair_idx": 15,
+    "src": "ORDHT9TX",
+    "tgt": "OSZV3Q38",
+    "tooth": 36,
+    "pt2pt_mm": 1.6396,
+    "pt2pl_mm": 1.6578
+  },
+  {
+    "pair_idx": 16,
+    "src": "OEIWQQMQ",
+    "tgt": "SE68JIRS",
+    "tooth": 36,
+    "pt2pt_mm": 0.9795,
+    "pt2pl_mm": 0.959
+  },
+  {
+    "pair_idx": 17,
+    "src": "SE68JIRS",
+    "tgt": "XG9DMI04",
+    "tooth": 36,
+    "pt2pt_mm": 3.7692,
+    "pt2pl_mm": 3.7437
+  },
+  {
+    "pair_idx": 18,
+    "src": "XG9DMI04",
+    "tgt": "UHU2XH25",
+    "tooth": 36,
+    "pt2pt_mm": 0.6389,
+    "pt2pl_mm": 0.6393
+  },
+  {
+    "pair_idx": 19,
+    "src": "UHU2XH25",
+    "tgt": "RAFITTZB",
+    "tooth": 36,
+    "pt2pt_mm": 2.7881,
+    "pt2pl_mm": 2.8344
+  },
+  {
+    "pair_idx": 20,
+    "src": "RAFITTZB",
+    "tgt": "ULCJXQS5",
+    "tooth": 36,
+    "pt2pt_mm": 0.6769,
+    "pt2pl_mm": 0.6568
+  },
+  {
+    "pair_idx": 21,
+    "src": "ULCJXQS5",
+    "tgt": "VNM3GH9Z",
+    "tooth": 36,
+    "pt2pt_mm": 2.3839,
+    "pt2pl_mm": 2.2068
+  },
+  {
+    "pair_idx": 22,
+    "src": "VNM3GH9Z",
+    "tgt": "WINM1RGX",
+    "tooth": 36,
+    "pt2pt_mm": 2.82,
+    "pt2pl_mm": 2.5109
+  },
+  {
+    "pair_idx": 23,
+    "src": "P2XZ9Q6L",
+    "tgt": "R7SB5B5N",
+    "tooth": 36,
+    "pt2pt_mm": 1.8946,
+    "pt2pl_mm": 1.8766
+  },
+  {
+    "pair_idx": 24,
+    "src": "R7SB5B5N",
+    "tgt": "XYCYM84N",
+    "tooth": 36,
+    "pt2pt_mm": 4.9268,
+    "pt2pl_mm": 4.9389
+  },
+  {
+    "pair_idx": 25,
+    "src": "X273URFW",
+    "tgt": "Y8BV16EI",
+    "tooth": 36,
+    "pt2pt_mm": 2.4401,
+    "pt2pl_mm": 2.4036
+  },
+  {
+    "pair_idx": 26,
+    "src": "Y8BV16EI",
+    "tgt": "W7PDBF6N",
+    "tooth": 36,
+    "pt2pt_mm": 0.9763,
+    "pt2pl_mm": 0.9786
+  },
+  {
+    "pair_idx": 27,
+    "src": "W7PDBF6N",
+    "tgt": "PM5K088N",
+    "tooth": 36,
+    "pt2pt_mm": 4.2163,
+    "pt2pl_mm": 4.2731
+  },
+  {
+    "pair_idx": 28,
+    "src": "PM5K088N",
+    "tgt": "R544MS3L",
+    "tooth": 36,
+    "pt2pt_mm": 1.7829,
+    "pt2pl_mm": 1.8985
+  }
+]

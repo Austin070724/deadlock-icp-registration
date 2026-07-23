@@ -1,0 +1,814 @@
+[
+  {
+    "pair_idx": 0,
+    "src": "PS0WAD4X",
+    "tgt": "VEAVRKX3",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 0.686
+  },
+  {
+    "pair_idx": 0,
+    "src": "PS0WAD4X",
+    "tgt": "VEAVRKX3",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 0.6876
+  },
+  {
+    "pair_idx": 0,
+    "src": "PS0WAD4X",
+    "tgt": "VEAVRKX3",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 0.7233
+  },
+  {
+    "pair_idx": 0,
+    "src": "PS0WAD4X",
+    "tgt": "VEAVRKX3",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 0.7295
+  },
+  {
+    "pair_idx": 1,
+    "src": "VEAVRKX3",
+    "tgt": "Q3NA514X",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 3.1558
+  },
+  {
+    "pair_idx": 1,
+    "src": "VEAVRKX3",
+    "tgt": "Q3NA514X",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 3.0112
+  },
+  {
+    "pair_idx": 1,
+    "src": "VEAVRKX3",
+    "tgt": "Q3NA514X",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 3.0765
+  },
+  {
+    "pair_idx": 1,
+    "src": "VEAVRKX3",
+    "tgt": "Q3NA514X",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 2.8789
+  },
+  {
+    "pair_idx": 2,
+    "src": "Q3NA514X",
+    "tgt": "QPYE7NOP",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 2.3144
+  },
+  {
+    "pair_idx": 2,
+    "src": "Q3NA514X",
+    "tgt": "QPYE7NOP",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 0.7375
+  },
+  {
+    "pair_idx": 2,
+    "src": "Q3NA514X",
+    "tgt": "QPYE7NOP",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 0.7788
+  },
+  {
+    "pair_idx": 2,
+    "src": "Q3NA514X",
+    "tgt": "QPYE7NOP",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 0.7527
+  },
+  {
+    "pair_idx": 3,
+    "src": "QPYE7NOP",
+    "tgt": "S0AON6PZ",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 3.1718
+  },
+  {
+    "pair_idx": 3,
+    "src": "QPYE7NOP",
+    "tgt": "S0AON6PZ",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 3.0174
+  },
+  {
+    "pair_idx": 3,
+    "src": "QPYE7NOP",
+    "tgt": "S0AON6PZ",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 2.7377
+  },
+  {
+    "pair_idx": 3,
+    "src": "QPYE7NOP",
+    "tgt": "S0AON6PZ",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 2.6748
+  },
+  {
+    "pair_idx": 4,
+    "src": "YNKZHRP0",
+    "tgt": "RZ69JRI9",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 3.6594
+  },
+  {
+    "pair_idx": 4,
+    "src": "YNKZHRP0",
+    "tgt": "RZ69JRI9",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 1.6418
+  },
+  {
+    "pair_idx": 4,
+    "src": "YNKZHRP0",
+    "tgt": "RZ69JRI9",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 2.9426
+  },
+  {
+    "pair_idx": 4,
+    "src": "YNKZHRP0",
+    "tgt": "RZ69JRI9",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 1.9092
+  },
+  {
+    "pair_idx": 5,
+    "src": "RZ69JRI9",
+    "tgt": "TUXRQYU8",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 3.6697
+  },
+  {
+    "pair_idx": 5,
+    "src": "RZ69JRI9",
+    "tgt": "TUXRQYU8",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 3.0403
+  },
+  {
+    "pair_idx": 5,
+    "src": "RZ69JRI9",
+    "tgt": "TUXRQYU8",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 2.5152
+  },
+  {
+    "pair_idx": 5,
+    "src": "RZ69JRI9",
+    "tgt": "TUXRQYU8",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 2.414
+  },
+  {
+    "pair_idx": 6,
+    "src": "TUXRQYU8",
+    "tgt": "SZQ66Y5A",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 1.9446
+  },
+  {
+    "pair_idx": 6,
+    "src": "TUXRQYU8",
+    "tgt": "SZQ66Y5A",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 1.9181
+  },
+  {
+    "pair_idx": 6,
+    "src": "TUXRQYU8",
+    "tgt": "SZQ66Y5A",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 1.7791
+  },
+  {
+    "pair_idx": 6,
+    "src": "TUXRQYU8",
+    "tgt": "SZQ66Y5A",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 1.782
+  },
+  {
+    "pair_idx": 7,
+    "src": "XH94C2GV",
+    "tgt": "YQXY68KA",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 1.7034
+  },
+  {
+    "pair_idx": 7,
+    "src": "XH94C2GV",
+    "tgt": "YQXY68KA",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 1.5321
+  },
+  {
+    "pair_idx": 7,
+    "src": "XH94C2GV",
+    "tgt": "YQXY68KA",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 1.5963
+  },
+  {
+    "pair_idx": 7,
+    "src": "XH94C2GV",
+    "tgt": "YQXY68KA",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 1.6889
+  },
+  {
+    "pair_idx": 8,
+    "src": "YQXY68KA",
+    "tgt": "WTZ3ZI3U",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 2.8936
+  },
+  {
+    "pair_idx": 8,
+    "src": "YQXY68KA",
+    "tgt": "WTZ3ZI3U",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 2.8054
+  },
+  {
+    "pair_idx": 8,
+    "src": "YQXY68KA",
+    "tgt": "WTZ3ZI3U",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 2.2176
+  },
+  {
+    "pair_idx": 8,
+    "src": "YQXY68KA",
+    "tgt": "WTZ3ZI3U",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 2.2255
+  },
+  {
+    "pair_idx": 9,
+    "src": "WTZ3ZI3U",
+    "tgt": "SJDH33M1",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 2.633
+  },
+  {
+    "pair_idx": 9,
+    "src": "WTZ3ZI3U",
+    "tgt": "SJDH33M1",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 2.3802
+  },
+  {
+    "pair_idx": 9,
+    "src": "WTZ3ZI3U",
+    "tgt": "SJDH33M1",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 2.2114
+  },
+  {
+    "pair_idx": 9,
+    "src": "WTZ3ZI3U",
+    "tgt": "SJDH33M1",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 2.3272
+  },
+  {
+    "pair_idx": 10,
+    "src": "SJDH33M1",
+    "tgt": "YN26T284",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 1.3779
+  },
+  {
+    "pair_idx": 10,
+    "src": "SJDH33M1",
+    "tgt": "YN26T284",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 1.1862
+  },
+  {
+    "pair_idx": 10,
+    "src": "SJDH33M1",
+    "tgt": "YN26T284",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 1.2136
+  },
+  {
+    "pair_idx": 10,
+    "src": "SJDH33M1",
+    "tgt": "YN26T284",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 1.2059
+  },
+  {
+    "pair_idx": 11,
+    "src": "YN26T284",
+    "tgt": "S5VIQ478",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 2.1084
+  },
+  {
+    "pair_idx": 11,
+    "src": "YN26T284",
+    "tgt": "S5VIQ478",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 2.0279
+  },
+  {
+    "pair_idx": 11,
+    "src": "YN26T284",
+    "tgt": "S5VIQ478",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 2.0075
+  },
+  {
+    "pair_idx": 11,
+    "src": "YN26T284",
+    "tgt": "S5VIQ478",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 1.9403
+  },
+  {
+    "pair_idx": 12,
+    "src": "S5VIQ478",
+    "tgt": "X9QY6TGT",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 2.3568
+  },
+  {
+    "pair_idx": 12,
+    "src": "S5VIQ478",
+    "tgt": "X9QY6TGT",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 2.0733
+  },
+  {
+    "pair_idx": 12,
+    "src": "S5VIQ478",
+    "tgt": "X9QY6TGT",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 1.9994
+  },
+  {
+    "pair_idx": 12,
+    "src": "S5VIQ478",
+    "tgt": "X9QY6TGT",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 2.0186
+  },
+  {
+    "pair_idx": 13,
+    "src": "X9QY6TGT",
+    "tgt": "PCXO5HOG",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 1.1469
+  },
+  {
+    "pair_idx": 13,
+    "src": "X9QY6TGT",
+    "tgt": "PCXO5HOG",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 0.9588
+  },
+  {
+    "pair_idx": 13,
+    "src": "X9QY6TGT",
+    "tgt": "PCXO5HOG",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 0.9632
+  },
+  {
+    "pair_idx": 13,
+    "src": "X9QY6TGT",
+    "tgt": "PCXO5HOG",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 0.9632
+  },
+  {
+    "pair_idx": 14,
+    "src": "PCXO5HOG",
+    "tgt": "ORDHT9TX",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 1.9935
+  },
+  {
+    "pair_idx": 14,
+    "src": "PCXO5HOG",
+    "tgt": "ORDHT9TX",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 2.0517
+  },
+  {
+    "pair_idx": 14,
+    "src": "PCXO5HOG",
+    "tgt": "ORDHT9TX",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 1.8852
+  },
+  {
+    "pair_idx": 14,
+    "src": "PCXO5HOG",
+    "tgt": "ORDHT9TX",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 1.9116
+  },
+  {
+    "pair_idx": 15,
+    "src": "ORDHT9TX",
+    "tgt": "OSZV3Q38",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 1.4157
+  },
+  {
+    "pair_idx": 15,
+    "src": "ORDHT9TX",
+    "tgt": "OSZV3Q38",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 0.9379
+  },
+  {
+    "pair_idx": 15,
+    "src": "ORDHT9TX",
+    "tgt": "OSZV3Q38",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 0.9358
+  },
+  {
+    "pair_idx": 15,
+    "src": "ORDHT9TX",
+    "tgt": "OSZV3Q38",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 0.9392
+  },
+  {
+    "pair_idx": 16,
+    "src": "OEIWQQMQ",
+    "tgt": "SE68JIRS",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 1.1265
+  },
+  {
+    "pair_idx": 16,
+    "src": "OEIWQQMQ",
+    "tgt": "SE68JIRS",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 1.1058
+  },
+  {
+    "pair_idx": 16,
+    "src": "OEIWQQMQ",
+    "tgt": "SE68JIRS",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 1.0643
+  },
+  {
+    "pair_idx": 16,
+    "src": "OEIWQQMQ",
+    "tgt": "SE68JIRS",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 1.0643
+  },
+  {
+    "pair_idx": 17,
+    "src": "SE68JIRS",
+    "tgt": "XG9DMI04",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 1.4746
+  },
+  {
+    "pair_idx": 17,
+    "src": "SE68JIRS",
+    "tgt": "XG9DMI04",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 1.1917
+  },
+  {
+    "pair_idx": 17,
+    "src": "SE68JIRS",
+    "tgt": "XG9DMI04",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 0.6772
+  },
+  {
+    "pair_idx": 17,
+    "src": "SE68JIRS",
+    "tgt": "XG9DMI04",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 0.6772
+  },
+  {
+    "pair_idx": 18,
+    "src": "XG9DMI04",
+    "tgt": "UHU2XH25",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 0.6482
+  },
+  {
+    "pair_idx": 18,
+    "src": "XG9DMI04",
+    "tgt": "UHU2XH25",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 0.6605
+  },
+  {
+    "pair_idx": 18,
+    "src": "XG9DMI04",
+    "tgt": "UHU2XH25",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 0.6584
+  },
+  {
+    "pair_idx": 18,
+    "src": "XG9DMI04",
+    "tgt": "UHU2XH25",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 0.6586
+  },
+  {
+    "pair_idx": 19,
+    "src": "UHU2XH25",
+    "tgt": "RAFITTZB",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 3.297
+  },
+  {
+    "pair_idx": 19,
+    "src": "UHU2XH25",
+    "tgt": "RAFITTZB",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 3.0463
+  },
+  {
+    "pair_idx": 19,
+    "src": "UHU2XH25",
+    "tgt": "RAFITTZB",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 3.204
+  },
+  {
+    "pair_idx": 19,
+    "src": "UHU2XH25",
+    "tgt": "RAFITTZB",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 3.1215
+  },
+  {
+    "pair_idx": 20,
+    "src": "RAFITTZB",
+    "tgt": "ULCJXQS5",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 2.4811
+  },
+  {
+    "pair_idx": 20,
+    "src": "RAFITTZB",
+    "tgt": "ULCJXQS5",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 2.3371
+  },
+  {
+    "pair_idx": 20,
+    "src": "RAFITTZB",
+    "tgt": "ULCJXQS5",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 1.8014
+  },
+  {
+    "pair_idx": 20,
+    "src": "RAFITTZB",
+    "tgt": "ULCJXQS5",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 1.5571
+  },
+  {
+    "pair_idx": 21,
+    "src": "ULCJXQS5",
+    "tgt": "VNM3GH9Z",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 3.1958
+  },
+  {
+    "pair_idx": 21,
+    "src": "ULCJXQS5",
+    "tgt": "VNM3GH9Z",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 2.9932
+  },
+  {
+    "pair_idx": 21,
+    "src": "ULCJXQS5",
+    "tgt": "VNM3GH9Z",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 2.9941
+  },
+  {
+    "pair_idx": 21,
+    "src": "ULCJXQS5",
+    "tgt": "VNM3GH9Z",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 0.7109
+  },
+  {
+    "pair_idx": 22,
+    "src": "VNM3GH9Z",
+    "tgt": "WINM1RGX",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 0.9945
+  },
+  {
+    "pair_idx": 22,
+    "src": "VNM3GH9Z",
+    "tgt": "WINM1RGX",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 1.0993
+  },
+  {
+    "pair_idx": 22,
+    "src": "VNM3GH9Z",
+    "tgt": "WINM1RGX",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 1.046
+  },
+  {
+    "pair_idx": 22,
+    "src": "VNM3GH9Z",
+    "tgt": "WINM1RGX",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 1.046
+  },
+  {
+    "pair_idx": 23,
+    "src": "P2XZ9Q6L",
+    "tgt": "R7SB5B5N",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 2.1223
+  },
+  {
+    "pair_idx": 23,
+    "src": "P2XZ9Q6L",
+    "tgt": "R7SB5B5N",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 2.048
+  },
+  {
+    "pair_idx": 23,
+    "src": "P2XZ9Q6L",
+    "tgt": "R7SB5B5N",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 1.8324
+  },
+  {
+    "pair_idx": 23,
+    "src": "P2XZ9Q6L",
+    "tgt": "R7SB5B5N",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 2.0765
+  },
+  {
+    "pair_idx": 24,
+    "src": "R7SB5B5N",
+    "tgt": "XYCYM84N",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 0.9839
+  },
+  {
+    "pair_idx": 24,
+    "src": "R7SB5B5N",
+    "tgt": "XYCYM84N",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 0.9384
+  },
+  {
+    "pair_idx": 24,
+    "src": "R7SB5B5N",
+    "tgt": "XYCYM84N",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 0.9385
+  },
+  {
+    "pair_idx": 24,
+    "src": "R7SB5B5N",
+    "tgt": "XYCYM84N",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 1.0208
+  },
+  {
+    "pair_idx": 25,
+    "src": "X273URFW",
+    "tgt": "Y8BV16EI",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 2.8098
+  },
+  {
+    "pair_idx": 25,
+    "src": "X273URFW",
+    "tgt": "Y8BV16EI",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 2.3682
+  },
+  {
+    "pair_idx": 25,
+    "src": "X273URFW",
+    "tgt": "Y8BV16EI",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 2.3443
+  },
+  {
+    "pair_idx": 25,
+    "src": "X273URFW",
+    "tgt": "Y8BV16EI",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 2.2966
+  },
+  {
+    "pair_idx": 26,
+    "src": "Y8BV16EI",
+    "tgt": "W7PDBF6N",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 0.9841
+  },
+  {
+    "pair_idx": 26,
+    "src": "Y8BV16EI",
+    "tgt": "W7PDBF6N",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 0.9821
+  },
+  {
+    "pair_idx": 26,
+    "src": "Y8BV16EI",
+    "tgt": "W7PDBF6N",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 0.9752
+  },
+  {
+    "pair_idx": 26,
+    "src": "Y8BV16EI",
+    "tgt": "W7PDBF6N",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 0.9855
+  },
+  {
+    "pair_idx": 27,
+    "src": "W7PDBF6N",
+    "tgt": "PM5K088N",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 2.6906
+  },
+  {
+    "pair_idx": 27,
+    "src": "W7PDBF6N",
+    "tgt": "PM5K088N",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 2.1479
+  },
+  {
+    "pair_idx": 27,
+    "src": "W7PDBF6N",
+    "tgt": "PM5K088N",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 2.1169
+  },
+  {
+    "pair_idx": 27,
+    "src": "W7PDBF6N",
+    "tgt": "PM5K088N",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 2.1547
+  },
+  {
+    "pair_idx": 28,
+    "src": "PM5K088N",
+    "tgt": "R544MS3L",
+    "radius_pct": 3,
+    "chamfer_mean_mm": 2.1171
+  },
+  {
+    "pair_idx": 28,
+    "src": "PM5K088N",
+    "tgt": "R544MS3L",
+    "radius_pct": 5,
+    "chamfer_mean_mm": 1.9018
+  },
+  {
+    "pair_idx": 28,
+    "src": "PM5K088N",
+    "tgt": "R544MS3L",
+    "radius_pct": 7,
+    "chamfer_mean_mm": 1.8442
+  },
+  {
+    "pair_idx": 28,
+    "src": "PM5K088N",
+    "tgt": "R544MS3L",
+    "radius_pct": 10,
+    "chamfer_mean_mm": 1.4982
+  }
+]
